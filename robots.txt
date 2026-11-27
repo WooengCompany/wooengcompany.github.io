@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Sitemap: https://wooengcompany.github.io/sitemap.xml
+Sitemap: https://wooengcompany.github.io/HockeyTalk/sitemap.xml
+Sitemap: https://wooengcompany.github.io/Rinkline/sitemap.xml
+Sitemap: https://wooengcompany.github.io/Crush-Hockey/sitemap.xml
+Sitemap: https://wooengcompany.github.io/Rhinos-Hockey/sitemap.xml
+Sitemap: https://wooengcompany.github.io/SP-Hockey/sitemap.xml
+Sitemap: https://wooengcompany.github.io/Girlcrush-Hockey/sitemap.xml
